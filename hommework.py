@@ -1,33 +1,45 @@
-# a= int(input())               #1 masala
-# b = 0
-# for i in range(1,a+1):
-#     b = b + i
-#     print(i,end=" ")
-
-# print (b)
-
-# a = int(input())              #2 masala
-# for i in range(a,1,-1):
+# a = int(input())          #1 masala
+# b = int(input())
+# sonlar =[]
+# for i in range (a,b):
 #     if i%2==0:
-#          print(i,end=" ")
+#         sonlar.append(i)
+# print(sonlar)
+
+# t=(1,2,3,4,5,6,7,8,9,10)              # 2 masala
+# for i in t:
+#     if i==4 or i==7:
+#         print(i,end=" ")
+
+
+# list1 = [(10, 20, 40), (40, 50, 60), (70, 80, 90)]    #3masala
+# vaqtincha_list = list(list1[0])
+# vaqtincha_list.append(100)
+# list1[0] = tuple(vaqtincha_list)
+# print(list1)
 
 
 
-# n = int(input())              #4 masala
-# for i in range(n, 0, -1):
-#     if i % 2 == 0:
-#         print(i, end=" ")
+# s = input()                           # 4 masala
+# t = tuple(s)
+# print(t)
 
-# for a in range(10,100):        #5 masala
-#     b = 0
-#     for i in range(1, a + 1):
-#         if a % i ==0:
-#             b=b+1
-#     if b == 2:
-#          print(a,end=" " )
 
-# a = int(input())              #6 masala
-# while a > 0:
-#     b = a % 10
-#     print(b, end=" ")
-#     a = a // 10
+
+
+# a = [[1, 2, 3], [4, 5, 6], [10, 11, 12], [7, 8, 9]]       #5 masala
+# katta = a[0]
+# for i in a:
+#     if sum(i) > sum(katta):
+#         katta = i
+
+# print(katta)
+
+
+# a = [1, 2, 3, 4]          #6 masala
+# s = "emp"
+# b = a.copy()
+# a.clear()
+# for i in range(len(b)):
+#     a.append(s + f"{b[i]}")
+# print(a)
